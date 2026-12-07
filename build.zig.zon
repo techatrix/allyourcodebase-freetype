@@ -12,8 +12,8 @@
     },
     .dependencies = .{
         .freetype = .{
-            .url = "https://download.savannah.gnu.org/releases/freetype/freetype-2.14.3.tar.xz",
-            .hash = "N-V-__8AAJo-LAHFNfa0p0oMQqmwlBEAZMOeo03azXgrKLTT",
+            .url = "git+https://gitlab.freedesktop.org/freetype/freetype.git?ref=VER-2-14-3#0a0221a1347e2f1e07c395263540026e9a0aa7c7",
+            .hash = "N-V-__8AAGJsqgDtM-7hGxs3GiSanZStnUfFiuHmioYRK3hN",
         },
         .libpng = .{
             .url = "git+https://github.com/allyourcodebase/libpng.git#a87c4b6284a826d53b0db5b52373edfdbce46639",
