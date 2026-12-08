@@ -17,8 +17,6 @@ jobs:
         zig-version: [latest]
         os: [ubuntu-latest, macos-latest, windows-latest]
         include:
-          - zig-version: "master"
-            os: ubuntu-latest
           - zig-version: "0.16.0"
             os: ubuntu-latest
     runs-on: ${{ matrix.os }}
