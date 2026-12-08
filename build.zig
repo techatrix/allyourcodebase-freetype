@@ -175,7 +175,10 @@ pub fn build(b: *std.Build) !void {
     const use_unix_ftsystem_c = target.result.os.tag != .windows;
     if (use_unix_ftsystem_c) {
         const ftconfig_h = b.addConfigHeader(.{
-            .style = .{ .autoconf_undef = upstream.path("builds/unix/ftconfig.h.in") },
+            .style = if (@hasField(std.Build.Step.ConfigHeader.Style, "autoconf_header"))
+                .{ .autoconf_header = upstream.path("builds/unix/ftconfig.h.in") }
+            else
+                .{ .autoconf_undef = upstream.path("builds/unix/ftconfig.h.in") },
         }, .{
             .HAVE_UNISTD_H = true, // standard posix header
             .HAVE_FCNTL_H = true, // standard posix header
